@@ -13,18 +13,6 @@
       "changelog": "Nah quasi nulla, la modalità incubo, bug fix e la sezione codci, non inserire eNric0P4p!."
     }, 
     {
-      "id": "com.gabry.ncc",
-      "name": "NCC: Viaggi Sicuri",
-      "developer": "ErMonello",
-      "icon": "ncc.png",
-      "description": "App per prenotare il servizio taxi NNC di Dario Martino",
-      "tag": "ncc-1.0",
-      "asset": "ncc-1.0.apk",
-      "versionCode": 1,
-      "versionName": "1.0",
-      "changelog": "Bug fix"
-    },
-    {
       "id": "com.ermonello.openstore",
       "name": "OpenStore",
       "developer": "ErMonello",

@@ -7,11 +7,11 @@
       "developer": "ErMonello",
       "icon": "hideandsurvive.png",
       "description": "Il mio giochino per Halloween btw, esplora, nasconditi e sopravvivi nel labirinto.",
-      "tag": "hideandsurvive-1.3",
-      "asset": "HideAndSurvive1.3.apk",
-      "versionCode": 1,
-      "versionName": "1.3",
-      "changelog": "Nah, quasi nulla: modalità Incubo, bug fix e sezione codici. Non inserire eNric0P4p!."
+      "tag": "H&S1.5",
+      "asset": "H&S1.5.apk",
+      "versionCode": 2,
+      "versionName": "1.5",
+      "changelog": "Λƨρξττลიdö Լïიننوลցوιö Նหiνغгيаլξ."
     },
     {
       "id": "com.robtopx.geometryjump",
@@ -20,7 +20,7 @@
       "icon": "gd.png",
       "description": "La versione completa di Geometry Dash.",
       "tag": "gd",
-      "asset": "gda.apk",
+      "asset": "gd.apk",
       "versionCode": 42,
       "versionName": "2.2.145",
       "changelog": ""

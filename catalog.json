@@ -1,3 +1,4 @@
+
 {
   "games": [
     {
@@ -5,35 +6,36 @@
       "name": "Hide And Survive",
       "developer": "ErMonello",
       "icon": "hideandsurvive.png",
-      "description": "Il mio giochino per Halloween btw, Esplora, nasconditi e sopravvivi nel labirinto",
+      "description": "Il mio giochino per Halloween btw, esplora, nasconditi e sopravvivi nel labirinto.",
       "tag": "hideandsurvive-1.3",
       "asset": "HideAndSurvive1.3.apk",
       "versionCode": 1,
       "versionName": "1.3",
-      "changelog": "Nah quasi nulla, la modalità incubo, bug fix e la sezione codci, non inserire eNric0P4p!."
-    }, 
+      "changelog": "Nah, quasi nulla: modalità Incubo, bug fix e sezione codici. Non inserire eNric0P4p!."
+    },
     {
       "id": "com.robtopx.geometryjump",
       "name": "Geometry Dash",
       "developer": "Robtop Games",
       "icon": "gd.png",
-      "description": "La versione completa di Geometry Dash",
+      "description": "La versione completa di Geometry Dash.",
       "tag": "gd",
       "asset": "gda.apk",
       "versionCode": 42,
       "versionName": "2.2.145",
+      "changelog": ""
     },
     {
       "id": "com.ermonello.openstore",
       "name": "OpenStore",
       "developer": "ErMonello",
       "icon": "openstore.png",
-      "description": "Il mio store, da cuoi puoi scaricare le mie app e i miei giochi :)",
+      "description": "Il mio store, da cui puoi scaricare le mie app e i miei giochi :)",
       "tag": "openstore-1.2.0",
       "asset": "OpenStore-1.2.0.apk",
       "versionCode": 4,
       "versionName": "1.2.0",
-      "changelog": "Grafica rinnovata con Material You, barra flottante, screenshot e sezioni Mod e Beta"
+      "changelog": "Grafica rinnovata con Material You, barra flottante, screenshot e sezioni Mod e Beta."
     }
   ]
 }

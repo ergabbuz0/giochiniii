@@ -31,7 +31,7 @@
       "description": "Il mio store, da cuoi puoi scaricare le mie app e i miei giochi :)",
       "tag": "openstore-1.2.0",
       "asset": "OpenStore-1.2.0.apk",
-      "versionCode": 4",
+      "versionCode": 4,
       "versionName": "1.2.0",
       "changelog": "Grafica rinnovata con Material You, barra flottante, screenshot e sezioni Mod e Beta"
     }

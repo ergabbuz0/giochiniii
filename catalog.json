@@ -13,6 +13,18 @@
       "changelog": "Nah quasi nulla, la modalità incubo, bug fix e la sezione codci, non inserire eNric0P4p!."
     }, 
     {
+      "id": "com.robtopx.geometryjump",
+      "name": "Geometry Dash",
+      "developer": "Robtop Games",
+      "icon": "gd.jpg",
+      "description": "Il mio store, da cuoi puoi scaricare le mie app e i miei giochi :)",
+      "tag": "openstore-1.2.0",
+      "asset": "OpenStore-1.2.0.apk",
+      "versionCode": 4,
+      "versionName": "1.2.0",
+      "changelog": "Grafica rinnovata con Material You, barra flottante, screenshot e sezioni Mod e Beta"
+    }
+    {
       "id": "com.ermonello.openstore",
       "name": "OpenStore",
       "developer": "ErMonello",

@@ -16,12 +16,12 @@
       "id": "com.robtopx.geometryjump",
       "name": "Geometry Dash",
       "developer": "Robtop Games",
-      "icon": "gd.jpg",
+      "icon": "gd.png",
       "description": "La versione completa di Geometry Dash",
       "tag": "gd",
       "asset": "gda.apk",
       "versionCode": 42,
-      "versionName": "2.2.145".
+      "versionName": "2.2.145"
     }
     {
       "id": "com.ermonello.openstore",
